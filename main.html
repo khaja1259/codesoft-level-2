@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ఆనపూర్ణ మెస్ అండ్ హోటల్</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ff9933, #ffcc66);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    header {
+      background-color: #b34700;
+      padding: 15px 30px;
+      font-size: 26px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .header-title {
+      color: #fff;
+    }
+
+    .header-buttons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .header-btn {
+      background-color: #fff;
+      color: #b34700;
+      border: none;
+      padding: 8px 18px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .header-btn:hover {
+      background-color: #803300;
+      color: #fff;
+    }
+
+    /* About Section */
+    .about {
+      background: #fff3e6;
+      color: #333;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 12px;
+      width: 90%;
+      max-width: 1000px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      line-height: 1.6;
+    }
+
+    .about div {
+      flex: 1;
+    }
+
+    .about h2 {
+      color: #b34700;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    /* Menu Images */
+    .menu {
+      align-content: space-between;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 20px;
+      padding: 20px;
+      flex: 1;
+    }
+
+    .menu img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 70px;
+      box-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+
+    .menu img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Menu List Button */
+    .menu1 {
+      display: block;
+      margin: 20px auto;
+      padding: 12px 25px;
+      font-size: 18px;
+      font-weight: bold;
+      background-color: #b34700;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .menu1:hover {
+      background-color: #803300;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #803300;
+      padding: 15px;
+      font-size: 14px;
+      text-align: center;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-title">ఆనపూర్ణ మెస్ అండ్ హోటల్</div>
+    <div class="header-buttons">
+      <button class="header-btn" onclick="goToPage('login.html')">Login</button>
+      <button class="header-btn" onclick="goToPage('sigin.html')">Sign In</button>
+    </div>
+  </header>
+
+  <!-- About Section (Telugu + English) -->
+  <div class="about">
+    <!-- English (Left) -->
+    <div>
+      <h2>🍴 Our Food & Services</h2>
+      <p>
+        At <b>Annapurna Mess & Hotel</b>, we serve <strong>fresh, tasty, and hygienic food</strong> for everyone.  
+        Our menu covers <b>Breakfast, Lunch, and Dinner</b> with both South Indian and North Indian dishes.  
+        We provide <b>home delivery, online orders, and catering services</b> for your special occasions.  
+        Enjoy healthy and delicious meals every day with us! ✨
+      </p>
+    </div>
+
+    <!-- Telugu (Right) -->
+    <div>
+      <h2>🍴 మా భోజన సర్వీసులు</h2>
+      <p>
+        ఆనపూర్ణ మెస్ అండ్ హోటల్ లో మీ కోసం <b>తాజా, రుచికరమైన మరియు శుభ్రతతో కూడిన భోజనం</b> అందుబాటులో ఉంటుంది.  
+        మేము <strong>ఉదయం అల్పాహారం, మధ్యాహ్నం భోజనం, మరియు రాత్రి విందు</strong> కోసం ప్రత్యేక వంటకాలను అందిస్తున్నాం.  
+        మా సేవల్లో <b>హోమ్ డెలివరీ, ఆన్‌లైన్ ఆర్డర్లు మరియు క్యాటరింగ్</b> కూడా ఉన్నాయి.  
+        మీ కుటుంబంతో రుచికరమైన భోజనాన్ని ఆనందించండి! ✨
+      </p>
+    </div>
+  </div>
+
+  <!-- Menu Images -->
+  <div class="menu">
+    <img src="download.webp" alt="Food Item 1">
+    <img src="download1.jpg" alt="Food Item 2">
+    <img src="download2.webp" alt="Food Item 3">
+  </div>
+
+  <!-- Menu List Button -->
+  <a href="memu.html"><button class="menu1">📖 View Menu List</button></a>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 ఆనపూర్ణ మెస్ అండ్ హోటల్ - All Rights Reserved
+  </footer>
+
+  <script>
+    function goToPage(page) {
+      window.location.href = page;
+    }
+  </script>
+</body>
+</html>

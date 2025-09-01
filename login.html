@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - ఆనపూర్ణ మెస్ అండ్ హోటల్</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ff9933, #ffcc66);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .form-box {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+      text-align: center;
+      width: 300px;
+    }
+    h2 { color: #b34700; }
+    input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    button {
+      background-color: #b34700;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #803300;
+    }
+    #msg { margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <div class="form-box">
+    <h2>Login</h2>
+    <input type="text" id="name" placeholder="Enter Username" required>
+    <input type="password" id="password" placeholder="Enter Password" required>
+    <button onclick="checkUser()">Login</button>
+    <p id="msg"></p>
+  </div>
+
+ <script>
+    function checkUser() {
+      const name = document.getElementById("name").value.trim();
+      const password = document.getElementById("password").value.trim();
+
+      const storedName = localStorage.getItem("username");
+      const storedPassword = localStorage.getItem("password");
+
+      if(name === storedName && password === storedPassword){
+        document.getElementById("msg").innerText = "Login Successful ✅ Redirecting...";
+        document.getElementById("msg").style.color = "green";
+
+        // Redirect to main page
+        setTimeout(()=> window.location.href=".html", 1500);
+      } else {
+        document.getElementById("msg").innerText = "Invalid Username or Password ❌";
+        document.getElementById("msg").style.color = "red";
+      }
+    }
+  </script>
+</body>
+</html>
+
+<script>
+  function checkUser() {
+    const name = document.getElementById("name").value.trim();
+    const password = document.getElementById("password").value.trim();
+
+    const storedName = localStorage.getItem("username");
+    const storedPassword = localStorage.getItem("password");
+
+    if(name === storedName && password === storedPassword){
+      document.getElementById("msg").innerText = "Login Successful ✅ Redirecting...";
+      document.getElementById("msg").style.color = "green";
+
+      // Mark user as logged in
+      localStorage.setItem("isLoggedIn", "true");
+
+      // Redirect to landing page
+      setTimeout(()=> window.location.href="main.html", 1500);
+    } else {
+      document.getElementById("msg").innerText = "Invalid Username or Password ❌";
+      document.getElementById("msg").style.color = "red";
+    }
+  }
+</script>
+

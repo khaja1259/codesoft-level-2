@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu List</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #f9d423, #ff4e50);
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      color: white;
+      margin-bottom: 30px;
+    }
+    .meal {
+      background: white;
+      padding: 20px;
+      margin: 20px auto;
+      border-radius: 15px;
+      width: 350px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .meal:hover {
+      transform: scale(1.05);
+    }
+    .meal h2 {
+      color: #ff4e50;
+      margin-bottom: 15px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      padding: 10px;
+      font-size: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #ddd;
+    }
+    button {
+      background: #ff4e50;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #d63c3c;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🍽️ Delicious Menu</h1>
+
+  <div class="container">
+    <!-- Breakfast -->
+    <div class="meal">
+      <h2>🥞 Breakfast</h2>
+      <ul>
+        <li>Idli & Sambar <button onclick="orderNow('Idli & Sambar')">Order</button></li>
+        <li>Dosa & Chutney <button onclick="orderNow('Dosa & Chutney')">Order</button></li>
+        <li>Poori & Curry <button onclick="orderNow('Poori & Curry')">Order</button></li>
+        <li>Upma <button onclick="orderNow('Upma')">Order</button></li>
+        <li>Pesarattu <button onclick="orderNow('Pesarattu')">Order</button></li>
+      </ul>
+    </div>
+
+    <!-- Lunch -->
+    <div class="meal">
+      <h2>🍛 Lunch</h2>
+      <ul>
+        <li>Rice with Dal <button onclick="orderNow('Rice with Dal')">Order</button></li>
+        <li>Vegetable Curry <button onclick="orderNow('Vegetable Curry')">Order</button></li>
+        <li>Curd Rice <button onclick="orderNow('Curd Rice')">Order</button></li>
+        <li>Biryani <button onclick="orderNow('Biryani')">Order</button></li>
+        <li>Paneer Butter Masala <button onclick="orderNow('Paneer Butter Masala')">Order</button></li>
+      </ul>
+    </div>
+
+    <!-- Dinner -->
+    <div class="meal">
+      <h2>🍲 Dinner</h2>
+      <ul>
+        <li>Chapati & Curry <button onclick="orderNow('Chapati & Curry')">Order</button></li>
+        <li>Fried Rice <button onclick="orderNow('Fried Rice')">Order</button></li>
+        <li>Pulao <button onclick="orderNow('Pulao')">Order</button></li>
+        <li>Veg Noodles <button onclick="orderNow('Veg Noodles')">Order</button></li>
+        <li>Tomato Soup <button onclick="orderNow('Tomato Soup')">Order</button></li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    function orderNow(item) {
+      alert("✅ You selected: " + item + "\nWe will redirect you to the order page soon!");
+      // Example redirect (you can replace order.html with your real page)
+      // window.location.href = "order.html?item=" + encodeURIComponent(item);
+    }
+  </script>
+</body>
+</html>
